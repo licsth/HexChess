@@ -27,7 +27,8 @@ const botDelay = 100; // delay of bot's move in ms (so that you can see what it 
 
 export const Gameboard: FunctionComponent = ({}) => {
   const [color, setColor] = useState<TailwindColor>("slate");
-  const [isPlayingAgainstBot, setIsPlayingAgainstBot] = useState(true);
+  // computer player is disabled (two-player game); set to true to play against the bot again
+  const [isPlayingAgainstBot, setIsPlayingAgainstBot] = useState(false);
   const accentColor = useMemo(
     () => getAccentColorForBoardColor(color),
     [color]
